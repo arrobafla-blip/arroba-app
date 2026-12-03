@@ -1,103 +1,100 @@
 <!doctype html>
 <html lang="pt-BR">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width,initial-scale=1">
-  <meta name="theme-color" content="#f7f3ed">
-  <title>arroba — seu espaço criativo</title>
-  <style>
-    :root{--paper:#f7f3ed;--card:#fffdf9;--ink:#28251f;--muted:#827d73;--line:#e9e2d8;--accent:#d56f58;--accent-soft:#f7e6df;--olive:#7c8060;--shadow:0 12px 35px #453a2b0b}
-    *{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.5 Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif}
-    button,input,textarea{font:inherit}button{cursor:pointer}
-    .app{min-height:100vh;display:grid;grid-template-columns:250px 1fr}
-    aside{padding:30px 20px;border-right:1px solid var(--line);background:#fbf8f3}
-    .brand{font-family:Georgia,serif;font-size:34px;letter-spacing:-2px}.brand span{color:var(--accent)}
-    .tag{font-size:11px;letter-spacing:2px;text-transform:uppercase;color:var(--muted);margin:2px 0 36px}
-    .nav-label{font-size:10px;letter-spacing:1.8px;text-transform:uppercase;color:#a29b90;margin:24px 10px 9px}
-    nav{display:grid;gap:5px}.nav-btn{border:0;background:transparent;text-align:left;padding:11px 12px;border-radius:11px;color:#625d54;display:flex;gap:11px;align-items:center}.nav-btn:hover,.nav-btn.active{background:var(--accent-soft);color:#8f4637}.nav-btn .ico{width:20px;text-align:center}
-    .side-note{margin-top:42px;padding:15px;border:1px solid var(--line);border-radius:14px;color:var(--muted);font:italic 14px/1.5 Georgia,serif}
-    main{padding:36px clamp(22px,5vw,70px);max-width:1400px;width:100%;margin:auto}
-    .top{display:flex;justify-content:space-between;align-items:center;gap:20px;margin-bottom:34px}.eyebrow{font-size:11px;letter-spacing:2px;text-transform:uppercase;color:var(--olive)}
-    h1{font:normal clamp(30px,4vw,43px)/1.1 Georgia,serif;letter-spacing:-1.2px;margin:8px 0}.sub{color:var(--muted);margin:0}
-    .date{color:var(--muted);font-size:13px;text-align:right}
-    .welcome{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:28px 30px;box-shadow:var(--shadow);display:flex;justify-content:space-between;align-items:center;gap:24px;margin-bottom:22px}
-    .welcome h2{font:normal 25px Georgia,serif;margin:0 0 7px}.welcome p{margin:0;color:var(--muted);max-width:520px}.spark{font-size:44px;color:var(--accent);padding:0 12px}
-    .section-head{display:flex;justify-content:space-between;align-items:center;margin:32px 0 14px}.section-head h2{font:normal 22px Georgia,serif;margin:0}.section-head small{color:var(--muted)}
-    .grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
-    .tile{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:19px;min-height:140px;box-shadow:var(--shadow)}
-    .tile .symbol{font-size:22px}.tile h3{font:normal 18px Georgia,serif;margin:12px 0 4px}.tile p{font-size:13px;color:var(--muted);margin:0}
-    .quick{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}.btn{border:1px solid var(--line);background:var(--card);border-radius:999px;padding:10px 16px;color:var(--ink)}.btn.primary{background:var(--accent);border-color:var(--accent);color:white}.btn:hover{transform:translateY(-1px)}
-    .empty{background:#fbf8f3;border:1px dashed #d8cfc2;border-radius:15px;padding:22px;color:var(--muted);font-size:14px}
-    .page{display:none}.page.active{display:block}
-    .editor{width:100%;padding:13px;border:1px solid var(--line);border-radius:12px;background:var(--card);margin:8px 0 12px;color:var(--ink)}
-    .idea{display:flex;justify-content:space-between;gap:12px;padding:14px 0;border-bottom:1px solid var(--line)}.idea:last-child{border:0}
-    @media(max-width:850px){.app{grid-template-columns:1fr}aside{padding:18px 18px 12px;border-right:0;border-bottom:1px solid var(--line)}.tag{margin-bottom:14px}nav{display:flex;overflow:auto;padding-bottom:5px}.nav-label,.side-note{display:none}.nav-btn{white-space:nowrap;padding:9px 11px}.top{margin-bottom:22px}.grid{grid-template-columns:repeat(2,minmax(0,1fr))}main{padding-top:24px}}
-    @media(max-width:520px){.grid{grid-template-columns:1fr}.welcome{padding:22px}.spark{display:none}.date{display:none}}
-  </style>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#fbf7fa">
+<title>arroba. — creative workspace</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600&display=swap');
+:root{--bg:#faf7fa;--paper:#fffdfd;--ink:#342d37;--muted:#928792;--line:#eee5ed;--pink:#d99bb9;--pink2:#f6e8ef;--rose:#a75f82;--lilac:#eeeafa;--lav:#8c7aa9;--sage:#eaf0e8;--gold:#f5eddf;--shadow:0 12px 35px #6d4d6810}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:14px/1.55 'DM Sans',sans-serif}button,input,textarea,select{font:inherit}button{cursor:pointer}
+.app{min-height:100vh;display:grid;grid-template-columns:246px minmax(0,1fr)}
+aside{background:#fffdfd;border-right:1px solid var(--line);padding:28px 18px;display:flex;flex-direction:column}
+.brand{font:600 37px/.95 'Playfair Display',serif;letter-spacing:-2px}.brand span{color:var(--pink)}.tag{font-size:10px;letter-spacing:2px;text-transform:uppercase;color:var(--muted);margin:9px 0 36px}
+.profile{display:flex;align-items:center;gap:10px;padding:11px;background:#fbf5f8;border-radius:14px;margin-bottom:28px}.avatar{width:34px;height:34px;border-radius:50%;display:grid;place-items:center;background:#f0dce7;color:var(--rose);font:16px 'Playfair Display',serif}.profile strong{display:block;font-size:12px}.profile small{color:var(--muted);font-size:10px}
+.nav-label{font-size:9px;letter-spacing:1.8px;text-transform:uppercase;color:#b0a4b0;margin:0 10px 9px}.nav{display:grid;gap:5px}.nav button{border:0;background:transparent;text-align:left;color:#766b78;padding:11px 12px;border-radius:11px;display:flex;align-items:center;gap:12px;font-size:13px}.nav button:hover,.nav button.active{background:var(--pink2);color:var(--rose)}.nav .ico{font-size:17px;width:20px;text-align:center}.side-bottom{margin-top:auto;padding:16px 14px;background:linear-gradient(145deg,#f8edf3,#f0edfa);border-radius:15px;color:#806d7e;font:italic 13px/1.6 'Playfair Display',serif}.side-bottom small{display:block;font:10px 'DM Sans';letter-spacing:1px;text-transform:uppercase;margin-top:8px;color:#a28e9e}
+main{padding:28px clamp(20px,4vw,58px) 60px;max-width:1500px;width:100%;margin:0 auto}.topbar{display:flex;justify-content:space-between;align-items:center;margin-bottom:32px}.crumb{color:var(--muted);font-size:11px}.top-actions{display:flex;align-items:center;gap:12px}.date-pill{padding:8px 13px;border:1px solid var(--line);background:#fff;border-radius:30px;color:#847786;font-size:11px}
+.eyebrow{font-size:10px;letter-spacing:2px;text-transform:uppercase;color:var(--rose)}h1{font:500 clamp(30px,3.8vw,43px)/1.12 'Playfair Display',serif;letter-spacing:-.8px;margin:7px 0}.sub{margin:0;color:var(--muted);font-size:13px}
+.hero{position:relative;overflow:hidden;display:flex;justify-content:space-between;align-items:center;gap:22px;padding:27px 30px;background:linear-gradient(110deg,#f8eaf1 0%,#f6eff8 58%,#eeedf8 100%);border:1px solid #f0e4ed;border-radius:20px;margin:25px 0 24px}.hero h2{font:500 25px 'Playfair Display',serif;margin:0 0 6px}.hero p{margin:0;color:#877786;max-width:520px;font-size:12px}.hero-art{font-size:55px;color:#c58eac;opacity:.75;padding:0 15px}
+.section-head{display:flex;justify-content:space-between;align-items:center;margin:28px 0 13px}.section-head h2{font:500 20px 'Playfair Display',serif;margin:0}.section-head small{font-size:10px;color:var(--muted)}
+.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:13px}.card{background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:17px;box-shadow:var(--shadow)}.metric{display:flex;justify-content:space-between;align-items:center}.metric .symbol{width:34px;height:34px;border-radius:11px;display:grid;place-items:center;background:var(--pink2);color:var(--rose);font-size:17px}.metric small{font-size:10px;color:var(--muted)}.metric strong{font:500 25px 'Playfair Display',serif;display:block;margin-top:9px}.card p{font-size:11px;color:var(--muted);margin:1px 0 0}
+.two-col{display:grid;grid-template-columns:1.35fr 1fr;gap:14px}.panel{background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:18px;box-shadow:var(--shadow);min-width:0}.panel-title{display:flex;justify-content:space-between;align-items:center;margin-bottom:14px}.panel-title h3{font:500 17px 'Playfair Display',serif;margin:0}.panel-title small{font-size:10px;color:var(--muted)}
+.task{display:flex;align-items:center;gap:10px;padding:10px 0;border-bottom:1px solid #f3edf2}.task:last-child{border:0}.dot{width:8px;height:8px;border-radius:50%;background:var(--pink);flex:none}.task strong{font-size:12px;font-weight:600}.task small{display:block;color:var(--muted);font-size:10px}.tag-pill{margin-left:auto;border-radius:30px;padding:4px 8px;background:var(--lilac);color:var(--lav);font-size:9px;white-space:nowrap}
+.quick{display:flex;gap:8px;flex-wrap:wrap;margin-top:16px}.btn{border:1px solid var(--line);background:#fff;border-radius:30px;padding:9px 14px;color:#675b68;font-size:11px}.btn.primary{background:var(--rose);border-color:var(--rose);color:#fff}.btn:hover{filter:brightness(.98);transform:translateY(-1px)}
+.page{display:none}.page.active{display:block}.form-card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:18px;margin:20px 0}.field{width:100%;padding:12px 13px;border:1px solid var(--line);border-radius:10px;background:#fdfbfd;color:var(--ink);outline:none;margin:6px 0}.field:focus{border-color:#d8a7c0;box-shadow:0 0 0 3px #f7eaf1}.field-row{display:grid;grid-template-columns:1fr 1fr;gap:9px}.field-label{font-size:10px;color:var(--muted);display:block;margin-top:6px}.empty{padding:22px;text-align:center;background:#fcf9fc;border:1px dashed #e8dce6;border-radius:13px;color:var(--muted);font-size:12px}
+.item{display:flex;justify-content:space-between;gap:14px;align-items:flex-start;padding:14px 2px;border-bottom:1px solid #f1eaf0}.item:last-child{border:0}.item strong{font-size:12px}.item p{font-size:11px;color:var(--muted);margin:4px 0 0;white-space:pre-wrap;overflow-wrap:anywhere}.item a{color:var(--rose);overflow-wrap:anywhere}.delete{border:0;background:transparent;color:#b5a7b3;font-size:11px}
+.calendar{display:grid;grid-template-columns:repeat(7,1fr);gap:6px}.dayname{text-align:center;font-size:9px;color:var(--muted);padding:5px}.day{min-height:76px;background:#fff;border:1px solid var(--line);border-radius:10px;padding:7px;font-size:10px;color:#7c7180}.day.today{border-color:#d7a0bb;background:#fff8fb}.day .num{font-weight:600}.event{display:block;margin-top:5px;padding:3px 4px;border-radius:5px;background:var(--pink2);color:#965c7b;font-size:8px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@media(max-width:900px){.app{grid-template-columns:1fr}aside{padding:17px 18px 12px;border-right:0;border-bottom:1px solid var(--line)}.profile,.nav-label,.side-bottom{display:none}.tag{margin:5px 0 14px}.nav{display:flex;overflow-x:auto;gap:3px}.nav button{white-space:nowrap;padding:9px 11px}.two-col{grid-template-columns:1fr}.topbar{margin-bottom:22px}}
+@media(max-width:560px){main{padding:20px 15px 40px}.cards{grid-template-columns:1fr 1fr}.hero{padding:21px}.hero-art{font-size:40px;padding:0}.field-row{grid-template-columns:1fr}.day{min-height:58px;padding:4px}.event{font-size:7px}.date-pill{display:none}}
+</style>
 </head>
-<body>
-<div class="app">
-  <aside>
-    <div class="brand">arroba<span>.</span></div>
-    <div class="tag">seu espaço criativo</div>
-    <div class="nav-label">workspace</div>
-    <nav aria-label="Navegação principal">
-      <button class="nav-btn active" data-page="inicio"><span class="ico">⌂</span> Visão geral</button>
-      <button class="nav-btn" data-page="ideias"><span class="ico">✳</span> Banco de ideias</button>
-      <button class="nav-btn" data-page="roteiros"><span class="ico">▤</span> Roteiros</button>
-      <button class="nav-btn" data-page="referencias"><span class="ico">♡</span> Referências</button>
-    </nav>
-    <div class="side-note">“Criatividade também é criar espaço para as ideias acontecerem.”</div>
-  </aside>
-  <main>
-    <section class="page active" id="inicio">
-      <div class="top"><div><div class="eyebrow">quarta-feira · seu cantinho de criação</div><h1>Olá, criativa.</h1><p class="sub">Um espaço para organizar ideias e transformar inspiração em conteúdo.</p></div><div class="date" id="today"></div></div>
-      <div class="welcome"><div><h2>Vamos tirar uma ideia do papel?</h2><p>Guarde referências, rascunhe roteiros e acompanhe seus projetos com leveza — tudo em um só lugar.</p><div class="quick"><button class="btn primary" data-go="ideias">＋ Nova ideia</button><button class="btn" data-go="roteiros">Escrever roteiro</button></div></div><div class="spark">✳</div></div>
-      <div class="section-head"><h2>Seu espaço de trabalho</h2><small>comece por onde fizer sentido</small></div>
-      <div class="grid">
-        <article class="tile"><div class="symbol">✳</div><h3>Banco de ideias</h3><p>Inspirações, temas e pautas para desenvolver depois.</p></article>
-        <article class="tile"><div class="symbol">▤</div><h3>Roteiros</h3><p>Estruture conteúdos, legendas e histórias.</p></article>
-        <article class="tile"><div class="symbol">♡</div><h3>Referências</h3><p>Salve links e referências que merecem ficar por perto.</p></article>
-      </div>
-      <div class="section-head"><h2>Comece com uma anotação</h2></div>
-      <div class="empty">Seu workspace está novinho. Adicione uma ideia ou um roteiro para começar a construir seu repertório.</div>
-    </section>
-    <section class="page" id="ideias">
-      <div class="eyebrow">capturar · organizar · desenvolver</div><h1>Banco de ideias</h1><p class="sub">Toda ideia merece um lugar antes de virar projeto.</p>
-      <form id="idea-form"><input class="editor" id="idea-input" placeholder="Escreva uma ideia, pauta ou inspiração..." required><button class="btn primary">＋ Salvar ideia</button></form>
-      <div class="section-head"><h2>Suas ideias</h2><small id="idea-count">0 registros</small></div><div class="empty" id="idea-list">Nenhuma ideia por aqui ainda.</div>
-    </section>
-    <section class="page" id="roteiros">
-      <div class="eyebrow">da ideia à publicação</div><h1>Roteiros</h1><p class="sub">Um espaço livre para desenvolver seus conteúdos.</p>
-      <input class="editor" id="script-title" placeholder="Título do roteiro">
-      <textarea class="editor" id="script-body" rows="9" placeholder="Comece seu rascunho aqui..."></textarea>
-      <button class="btn primary" id="save-script">Salvar roteiro</button>
-      <div class="section-head"><h2>Roteiros salvos</h2></div><div class="empty" id="script-list">Seus rascunhos aparecerão aqui.</div>
-    </section>
-    <section class="page" id="referencias">
-      <div class="eyebrow">repertório em construção</div><h1>Referências</h1><p class="sub">Links, perfis, campanhas e ideias visuais para consultar quando precisar.</p>
-      <form id="ref-form"><input class="editor" id="ref-title" placeholder="Nome da referência" required><input class="editor" id="ref-url" type="url" placeholder="https://..." required><button class="btn primary">＋ Salvar referência</button></form>
-      <div class="section-head"><h2>Sua coleção</h2></div><div class="empty" id="ref-list">Nenhuma referência salva ainda.</div>
-    </section>
-  </main>
-</div>
+<body><div class="app">
+<aside>
+ <div class="brand">arroba<span>.</span></div><div class="tag">creative workspace</div>
+ <div class="profile"><div class="avatar">a.</div><div><strong>Meu espaço criativo</strong><small>ideias em movimento ✿</small></div></div>
+ <div class="nav-label">seu estúdio</div>
+ <nav class="nav" aria-label="Navegação principal">
+  <button class="active" data-page="inicio"><span class="ico">⌂</span>Visão geral</button>
+  <button data-page="calendario"><span class="ico">▦</span>Calendário</button>
+  <button data-page="ideias"><span class="ico">✳</span>Banco de ideias</button>
+  <button data-page="roteiros"><span class="ico">▤</span>Roteiros</button>
+  <button data-page="referencias"><span class="ico">♡</span>Referências</button>
+ </nav>
+ <div class="side-bottom">“A criatividade floresce quando a gente cria espaço para ela.”<small>um dia de cada vez · ✿</small></div>
+</aside>
+<main>
+ <div class="topbar"><div class="crumb">MEU ESPAÇO / <span id="crumb">VISÃO GERAL</span></div><div class="top-actions"><span class="date-pill" id="today"></span><span style="color:#c58eac;font-size:19px">✿</span></div></div>
+ <section class="page active" id="inicio">
+  <div class="eyebrow">seu cantinho de criação</div><h1>Olá, criativa.</h1><p class="sub">Um lugar para organizar o caos criativo e transformar boas ideias em conteúdo.</p>
+  <div class="hero"><div><div class="eyebrow">um novo espaço, infinitas possibilidades</div><h2>O que vamos criar hoje?</h2><p>Planeje com intenção, guarde suas inspirações e acompanhe cada ideia até ela ganhar o mundo.</p><div class="quick"><button class="btn primary" data-go="ideias">＋ Nova ideia</button><button class="btn" data-go="calendario">Ver calendário</button></div></div><div class="hero-art">✿</div></div>
+  <div class="section-head"><h2>Seu panorama criativo</h2><small>seu espaço, seu ritmo</small></div>
+  <div class="cards">
+   <div class="card"><div class="metric"><div class="symbol">✳</div><small>IDEIAS GUARDADAS</small></div><strong id="count-ideas">0</strong><p>inspirações esperando sua vez</p></div>
+   <div class="card"><div class="metric"><div class="symbol" style="background:var(--lilac);color:var(--lav)">▤</div><small>ROTEIROS</small></div><strong id="count-scripts">0</strong><p>conteúdos em desenvolvimento</p></div>
+   <div class="card"><div class="metric"><div class="symbol" style="background:var(--sage);color:#71866c">▦</div><small>NO CALENDÁRIO</small></div><strong id="count-events">0</strong><p>publicações planejadas</p></div>
+  </div>
+  <div class="two-col" style="margin-top:15px">
+   <div class="panel"><div class="panel-title"><h3>Próximos conteúdos</h3><button class="btn" data-go="calendario">Abrir calendário ↗</button></div><div id="upcoming"><div class="empty">Seu calendário está livre por enquanto. Que tal planejar a primeira publicação?</div></div></div>
+   <div class="panel"><div class="panel-title"><h3>Um lembrete gentil</h3><small>✧ inspiração</small></div><p style="font:italic 18px/1.5 'Playfair Display';color:#8c7185;margin:5px 0 12px">“Feito com intenção vale mais do que perfeito e nunca publicado.”</p><p class="sub">Use este espaço para tirar ideias da cabeça, organizar prioridades e respeitar seu processo.</p></div>
+  </div>
+ </section>
+ <section class="page" id="calendario">
+  <div class="eyebrow">planejar · produzir · publicar</div><h1>Calendário editorial</h1><p class="sub">Visualize seus conteúdos e dê um lugar para cada ideia.</p>
+  <div class="form-card"><form id="event-form"><div class="field-row"><div><label class="field-label" for="event-title">CONTEÚDO</label><input class="field" id="event-title" placeholder="Ex.: Reel sobre rotina criativa" required></div><div><label class="field-label" for="event-date">DATA DE PUBLICAÇÃO</label><input class="field" id="event-date" type="date" required></div></div><div class="field-row"><div><label class="field-label" for="event-channel">CANAL</label><select class="field" id="event-channel"><option>Instagram</option><option>TikTok</option><option>LinkedIn</option><option>YouTube</option><option>Outro</option></select></div><div><label class="field-label" for="event-status">ETAPA</label><select class="field" id="event-status"><option>Ideia</option><option>Roteiro</option><option>Em produção</option><option>Agendado</option><option>Publicado</option></select></div></div><button class="btn primary">＋ Adicionar ao calendário</button></form></div>
+  <div class="panel"><div class="panel-title"><h3 id="month-label">Calendário</h3><div><button class="btn" id="prev-month">‹</button> <button class="btn" id="next-month">›</button></div></div><div class="calendar" id="calendar-grid"></div></div>
+  <div class="section-head"><h2>Conteúdos planejados</h2><small id="event-total">0 registros</small></div><div class="panel" id="event-list"><div class="empty">Nenhum conteúdo planejado ainda.</div></div>
+ </section>
+ <section class="page" id="ideias">
+  <div class="eyebrow">capturar · guardar · desenvolver</div><h1>Banco de ideias</h1><p class="sub">Nem toda ideia precisa nascer pronta. Primeiro, deixe-a existir.</p>
+  <div class="form-card"><form id="idea-form"><input class="field" id="idea-input" placeholder="Qual ideia apareceu por aí?" required><div class="field-row"><select class="field" id="idea-category"><option>Conteúdo</option><option>Campanha</option><option>Storytelling</option><option>Trend / formato</option><option>Projeto</option><option>Outros</option></select><input class="field" id="idea-note" placeholder="Contexto ou observação (opcional)"></div><button class="btn primary">＋ Guardar ideia</button></form></div>
+  <div class="section-head"><h2>Sua caixa de ideias</h2><small id="idea-count">0 registros</small></div><div class="panel" id="idea-list"><div class="empty">Seu mural começa com uma ideia. ✿</div></div>
+ </section>
+ <section class="page" id="roteiros">
+  <div class="eyebrow">desenvolver · lapidar · publicar</div><h1>Roteiros & textos</h1><p class="sub">Um espaço para dar forma às ideias: vídeos, legendas, carrosséis e campanhas.</p>
+  <div class="form-card"><label class="field-label" for="script-title">TÍTULO DO CONTEÚDO</label><input class="field" id="script-title" placeholder="Ex.: 5 coisas que aprendi criando conteúdo"><div class="field-row"><select class="field" id="script-format"><option>Reels / TikTok</option><option>Carrossel</option><option>Legenda</option><option>Stories</option><option>LinkedIn</option><option>Outro</option></select><select class="field" id="script-status"><option>Rascunho</option><option>Em revisão</option><option>Pronto para gravar</option><option>Finalizado</option></select></div><textarea class="field" id="script-body" rows="9" placeholder="Gancho, desenvolvimento, CTA, legenda... escreva livremente."></textarea><button class="btn primary" id="save-script">Salvar roteiro</button></div>
+  <div class="section-head"><h2>Seus textos</h2><small id="script-count">0 registros</small></div><div class="panel" id="script-list"><div class="empty">Seus rascunhos vão morar aqui.</div></div>
+ </section>
+ <section class="page" id="referencias">
+  <div class="eyebrow">repertório em construção</div><h1>Biblioteca de referências</h1><p class="sub">Perfis, campanhas, links, ideias visuais e tudo que inspira seu olhar.</p>
+  <div class="form-card"><form id="ref-form"><input class="field" id="ref-title" placeholder="Nome da referência" required><div class="field-row"><input class="field" id="ref-url" type="url" placeholder="https://..." required><select class="field" id="ref-type"><option>Perfil / Criador</option><option>Campanha</option><option>Identidade visual</option><option>Formato / Trend</option><option>Artigo / Estudo</option><option>Outro</option></select></div><button class="btn primary">＋ Salvar referência</button></form></div>
+  <div class="section-head"><h2>Seu repertório</h2><small id="ref-count">0 registros</small></div><div class="panel" id="ref-list"><div class="empty">Sua coleção de referências começa aqui. ♡</div></div>
+ </section>
+</main></div>
 <script>
-  const $=s=>document.querySelector(s);
-  const read=(k)=>{try{return JSON.parse(localStorage.getItem('arroba-'+k)||'[]')}catch{return []}};
-  const write=(k,v)=>localStorage.setItem('arroba-'+k,JSON.stringify(v));
-  const date=new Date();$('#today').textContent=date.toLocaleDateString('pt-BR',{day:'2-digit',month:'long',year:'numeric'});
-  function go(page){document.querySelectorAll('.page').forEach(p=>p.classList.toggle('active',p.id===page));document.querySelectorAll('.nav-btn').forEach(b=>b.classList.toggle('active',b.dataset.page===page));}
-  document.querySelectorAll('[data-page]').forEach(b=>b.addEventListener('click',()=>go(b.dataset.page)));
-  document.querySelectorAll('[data-go]').forEach(b=>b.addEventListener('click',()=>go(b.dataset.go)));
-  function renderIdeas(){const items=read('ideas');$('#idea-count').textContent=items.length+' registro(s)';$('#idea-list').className=items.length?'':'empty';$('#idea-list').innerHTML=items.length?items.map((x,i)=>'<div class="idea"><span></span><strong>'+escapeHtml(x)+'</strong><button class="btn" data-delete-idea="'+i+'">Excluir</button></div>').join(''):'Nenhuma ideia por aqui ainda.';document.querySelectorAll('[data-delete-idea]').forEach(b=>b.onclick=()=>{const a=read('ideas');a.splice(+b.dataset.deleteIdea,1);write('ideas',a);renderIdeas()})}
-  function renderScripts(){const a=read('scripts');$('#script-list').className=a.length?'':'empty';$('#script-list').innerHTML=a.length?a.map((x,i)=>'<div class="idea"><div><strong>'+escapeHtml(x.title)+'</strong><p>'+escapeHtml(x.body).slice(0,150)+'</p></div><button class="btn" data-delete-script="'+i+'">Excluir</button></div>').join(''):'Seus rascunhos aparecerão aqui.';document.querySelectorAll('[data-delete-script]').forEach(b=>b.onclick=()=>{const a=read('scripts');a.splice(+b.dataset.deleteScript,1);write('scripts',a);renderScripts()})}
-  function renderRefs(){const a=read('refs');$('#ref-list').className=a.length?'':'empty';$('#ref-list').innerHTML=a.length?a.map((x,i)=>'<div class="idea"><a href="'+escapeAttr(x.url)+'" target="_blank" rel="noopener">'+escapeHtml(x.title)+'</a><button class="btn" data-delete-ref="'+i+'">Excluir</button></div>').join(''):'Nenhuma referência salva ainda.';document.querySelectorAll('[data-delete-ref]').forEach(b=>b.onclick=()=>{const a=read('refs');a.splice(+b.dataset.deleteRef,1);write('refs',a);renderRefs()})}
-  function escapeHtml(s){return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
-  function escapeAttr(s){return escapeHtml(s)}
-  $('#idea-form').onsubmit=e=>{e.preventDefault();const a=read('ideas');a.unshift($('#idea-input').value.trim());write('ideas',a);$('#idea-input').value='';renderIdeas()};
-  $('#save-script').onclick=()=>{const title=$('#script-title').value.trim(),body=$('#script-body').value.trim();if(!title&&!body)return;const a=read('scripts');a.unshift({title:title||'Sem título',body});write('scripts',a);$('#script-title').value='';$('#script-body').value='';renderScripts()};
-  $('#ref-form').onsubmit=e=>{e.preventDefault();const a=read('refs');a.unshift({title:$('#ref-title').value.trim(),url:$('#ref-url').value.trim()});write('refs',a);$('#ref-title').value='';$('#ref-url').value='';renderRefs()};
-  renderIdeas();renderScripts();renderRefs();
-</script>
-</body>
-</html>
+const $=s=>document.querySelector(s), read=k=>{try{return JSON.parse(localStorage.getItem('arroba-'+k)||'[]')}catch{return[]}}, write=(k,v)=>localStorage.setItem('arroba-'+k,JSON.stringify(v)), esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+let shownMonth=new Date();const today=new Date();$('#today').textContent=today.toLocaleDateString('pt-BR',{day:'2-digit',month:'short',year:'numeric'});
+const labels={inicio:'VISÃO GERAL',calendario:'CALENDÁRIO EDITORIAL',ideias:'BANCO DE IDEIAS',roteiros:'ROTEIROS & TEXTOS',referencias:'REFERÊNCIAS'};
+function go(id){document.querySelectorAll('.page').forEach(p=>p.classList.toggle('active',p.id===id));document.querySelectorAll('[data-page]').forEach(b=>b.classList.toggle('active',b.dataset.page===id));$('#crumb').textContent=labels[id]||id;window.scrollTo({top:0,behavior:'smooth'});}
+document.querySelectorAll('[data-page]').forEach(b=>b.onclick=()=>go(b.dataset.page));document.querySelectorAll('[data-go]').forEach(b=>b.onclick=()=>go(b.dataset.go));
+function removeItem(key,i){const a=read(key);a.splice(i,1);write(key,a);renderAll()}
+function renderIdeas(){let a=read('ideas');$('#idea-count').textContent=a.length+' registro(s)';$('#idea-list').innerHTML=a.length?a.map((x,i)=>'<div class="item"><div><strong>'+esc(x.title)+'</strong><p>'+esc(x.category)+' · '+esc(x.note)+'</p></div><button class="delete" data-del-idea="'+i+'">Excluir</button></div>').join(''):'<div class="empty">Seu mural começa com uma ideia. ✿</div>';document.querySelectorAll('[data-del-idea]').forEach(b=>b.onclick=()=>removeItem('ideas',+b.dataset.delIdea))}
+function renderScripts(){let a=read('scripts');$('#script-count').textContent=a.length+' roteiro(s)';$('#script-list').innerHTML=a.length?a.map((x,i)=>'<div class="item"><div><strong>'+esc(x.title)+'</strong><p>'+esc(x.format)+' · '+esc(x.status)+'</p><p>'+esc(x.body).slice(0,260)+'</p></div><button class="delete" data-del-script="'+i+'">Excluir</button></div>').join(''):'<div class="empty">Seus rascunhos vão morar aqui.</div>';document.querySelectorAll('[data-del-script]').forEach(b=>b.onclick=()=>removeItem('scripts',+b.dataset.delScript))}
+function renderRefs(){let a=read('refs');$('#ref-count').textContent=a.length+' referência(s)';$('#ref-list').innerHTML=a.length?a.map((x,i)=>'<div class="item"><div><strong>'+esc(x.title)+'</strong><p>'+esc(x.type)+' · <a href="'+esc(x.url)+'" target="_blank" rel="noopener noreferrer">Abrir referência ↗</a></p></div><button class="delete" data-del-ref="'+i+'">Excluir</button></div>').join(''):'<div class="empty">Sua coleção de referências começa aqui. ♡</div>';document.querySelectorAll('[data-del-ref]').forEach(b=>b.onclick=()=>removeItem('refs',+b.dataset.delRef))}
+function renderCalendar(){let y=shownMonth.getFullYear(),m=shownMonth.getMonth(),first=new Date(y,m,1),last=new Date(y,m+1,0);$('#month-label').textContent=first.toLocaleDateString('pt-BR',{month:'long',year:'numeric'});let html=['D','S','T','Q','Q','S','S'].map(d=>'<div class="dayname">'+d+'</div>').join('');for(let i=0;i<first.getDay();i++)html+='<div></div>';let ev=read('events');for(let d=1;d<=last.getDate();d++){let key=y+'-'+String(m+1).padStart(2,'0')+'-'+String(d).padStart(2,'0'),list=ev.filter(e=>e.date===key);let isToday=key===today.getFullYear()+'-'+String(today.getMonth()+1).padStart(2,'0')+'-'+String(today.getDate()).padStart(2,'0');html+='<div class="day '+(isToday?'today':'')+'"><span class="num">'+d+'</span>'+list.map(e=>'<span class="event" title="'+esc(e.title)+'">'+esc(e.title)+'</span>').join('')+'</div>'}$('#calendar-grid').innerHTML=html;$('#event-total').textContent=ev.length+' registro(s)';$('#event-list').innerHTML=ev.length?ev.slice().sort((a,b)=>a.date.localeCompare(b.date)).map((e,i)=>'<div class="item"><div><strong>'+esc(e.title)+'</strong><p>'+new Date(e.date+'T12:00:00').toLocaleDateString('pt-BR')+' · '+esc(e.channel)+' · '+esc(e.status)+'</p></div><button class="delete" data-del-event="'+i+'">Excluir</button></div>').join(''):'<div class="empty">Nenhum conteúdo planejado ainda.</div>';document.querySelectorAll('[data-del-event]').forEach(b=>b.onclick=()=>{let a=read('events').slice().sort((x,y)=>x.date.localeCompare(y.date));a.splice(+b.dataset.delEvent,1);write('events',a);renderAll()});let upcoming=ev.filter(e=>e.date>=today.toISOString().slice(0,10)).sort((a,b)=>a.date.localeCompare(b.date)).slice(0,4);$('#upcoming').innerHTML=upcoming.length?upcoming.map(e=>'<div class="task"><span class="dot"></span><div><strong>'+esc(e.title)+'</strong><small>'+new Date(e.date+'T12:00:00').toLocaleDateString('pt-BR')+' · '+esc(e.channel)+'</small></div><span class="tag-pill">'+esc(e.status)+'</span></div>').join(''):'<div class="empty">Seu calendário está livre por enquanto. Que tal planejar a primeira publicação?</div>'}
+function renderAll(){renderIdeas();renderScripts();renderRefs();renderCalendar();$('#count-ideas').textContent=read('ideas').length;$('#count-scripts').textContent=read('scripts').length;$('#count-events').textContent=read('events').length}
+$('#idea-form').onsubmit=e=>{e.preventDefault();let a=read('ideas');a.unshift({title:$('#idea-input').value.trim(),category:$('#idea-category').value,note:$('#idea-note').value.trim()});write('ideas',a);e.target.reset();renderAll()};
+$('#save-script').onclick=()=>{let title=$('#script-title').value.trim(),body=$('#script-body').value.trim();if(!title&&!body)return;let a=read('scripts');a.unshift({title:title||'Sem título',body,format:$('#script-format').value,status:$('#script-status').value});write('scripts',a);$('#script-title').value='';$('#script-body').value='';renderAll()};
+$('#ref-form').onsubmit=e=>{e.preventDefault();let a=read('refs');a.unshift({title:$('#ref-title').value.trim(),url:$('#ref-url').value.trim(),type:$('#ref-type').value});write('refs',a);e.target.reset();renderAll()};
+$('#event-form').onsubmit=e=>{e.preventDefault();let a=read('events');a.push({title:$('#event-title').value.trim(),date:$('#event-date').value,channel:$('#event-channel').value,status:$('#event-status').value});write('events',a);e.target.reset();renderAll()};
+$('#prev-month').onclick=()=>{shownMonth.setMonth(shownMonth.getMonth()-1);renderCalendar()};$('#next-month').onclick=()=>{shownMonth.setMonth(shownMonth.getMonth()+1);renderCalendar()};
+renderAll();
+</script></body></html>
