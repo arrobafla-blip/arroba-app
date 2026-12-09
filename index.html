@@ -77,6 +77,53 @@ aside{border-radius:0 0 22px 22px}
  .week-controls{justify-content:flex-start}
 }
 
+
+/* Paleta inspirada na Pantone 2027 Aqua Splash */
+:root{
+ --bg:#edf5f3;--paper:#fffefa;--cream:#f5f0e6;--pink:#8ecfc9;--pink2:#dff1ed;
+ --rose:#397f7b;--blue:#9fcbd0;--blue2:#e3f0ef;--ink:#293b3b;--muted:#788987;
+ --line:#dce9e5;--graphite:#34494a;--shadow:0 14px 32px #355e5a14;
+}
+body{background:var(--bg);color:var(--ink)}
+aside{background:#fbfcf8;border-color:var(--line);box-shadow:0 5px 18px #355e5a0b}
+.brand span,.eyebrow{color:#397f7b}
+.nav button:hover,.nav button.active{background:#dff1ed;color:#286d69}
+.date-pill{background:#fbfcf8;border-color:#d8e7e2;color:#66817d}
+.desktop-hero{background:#dcefeb;border-color:#c8e3dc}
+.window{border-color:#d5e4df}
+.window-bar{background:#f8fbf7;border-color:#e4eeea}
+.window-three{background:#dcefeb;border-color:#c6e1da}
+.card,.panel,.form-card,.inspo-card,.editor-modal{background:var(--paper);border-color:var(--line)}
+.btn{border-color:#cbded9;background:#fffefa;color:#47615e}
+.btn.primary{background:#438f89;border-color:#438f89;color:white}
+.btn.primary:hover{background:#347c76}
+.field{background:#fbfdfb;border-color:#d8e7e2;color:var(--ink)}
+.field:focus{border-color:#6eaaa3;box-shadow:0 0 0 3px #dff1ed}
+.empty{background:#f7faf7;border-color:#d5e5df;color:#788987}
+.board-col{background:#e6efeb;border-color:#d3e2dc}
+.board-col:nth-child(2n){background:#e4eff1}
+.board-card{background:#fffefa;border-color:#dce9e5}
+.board-meta span,.tag-pill{background:#e3f0ef;color:#477d79}
+.board-col.drag-over{outline-color:#438f89}
+.week-dayhead.is-today{background:#e2f2ee;color:#347c76}
+.week-event{border-color:#d5e7e1;border-left-color:#65aaa2;background:#fffefa}
+.week-event-time{color:#397f7b}
+.week-event.is-done{border-left-color:#91b9ca;background:#f4f9f9}
+.week-event em{background:#e3f0ef;color:#477d79}
+.week-slot:hover{background:#f4faf8}
+.moodboard-hero{background:#dcefeb;border-color:#c8e3dc}
+.moodboard-cover{color:#397f7b;background:#f5f8f2;border-color:#d5e4df}
+.inspo-card:nth-child(3n+2){background:#f5f0e6}
+.inspo-card:nth-child(3n){background:#eaf2f1}
+.modal-close{background:#eaf3f0;color:#397f7b}
+.delete{color:#8d9895}
+a{color:#397f7b}
+aside{z-index:100;position:sticky}
+aside,.nav,.nav button{pointer-events:auto}
+.nav{position:relative;z-index:101}
+.nav button{position:relative;z-index:102;touch-action:manipulation}
+@media(max-width:600px){aside{z-index:100}.nav{width:100%;max-width:100%}}
+
 </style>
 </head>
 <body><div class="app">
@@ -175,4 +222,11 @@ const loadSavedMoodboard=async()=>{try{const db=await moodboardDbOpen();const tx
 $('#moodboard-file').addEventListener('change',async e=>{const file=e.target.files&&e.target.files[0];if(!file)return;if(file.type!=='application/pdf'&&!file.name.toLowerCase().endsWith('.pdf')){alert('Selecione um arquivo PDF.');return}try{const db=await moodboardDbOpen();const tx=db.transaction('files','readwrite');tx.objectStore('files').put(file,'current');tx.oncomplete=()=>showMoodboardPdf(file);tx.onerror=()=>{$('#moodboard-status').textContent='Não foi possível salvar o PDF. Tente um arquivo menor.'}}catch(err){$('#moodboard-status').textContent='Não foi possível salvar o PDF neste navegador.'}});
 loadSavedMoodboard();
 renderAll();
-</script></body></html>
+</script><script>
+/* Navegação independente: mantém as abas clicáveis mesmo se outro módulo falhar */
+(()=>{const labels={inicio:'VISÃO GERAL',quadro:'QUADRO DE CONTEÚDO',calendario:'PLANNER EDITORIAL',ideias:'BANCO DE IDEIAS',roteiros:'ROTEIROS & TEXTOS',referencias:'REFERÊNCIAS',inspiracoes:'MOODBOARD FLÁ'};
+function openPage(id){const page=document.getElementById(id);if(!page||!page.classList.contains('page'))return;document.querySelectorAll('.page').forEach(p=>p.classList.toggle('active',p===page));document.querySelectorAll('[data-page]').forEach(b=>b.classList.toggle('active',b.dataset.page===id));const crumb=document.getElementById('crumb');if(crumb)crumb.textContent=labels[id]||id;window.scrollTo({top:0,behavior:'auto'});}
+document.addEventListener('click',e=>{const nav=e.target.closest('[data-page]');const shortcut=e.target.closest('[data-go]');const target=nav||shortcut;if(!target)return;e.preventDefault();openPage(nav?nav.dataset.page:shortcut.dataset.go);},true);
+})();
+</script>
+</body></html>
